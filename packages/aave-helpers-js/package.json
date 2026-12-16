@@ -41,13 +41,13 @@
     "commander": "^14.0.3",
     "find-object-paths": "^1.1.0",
     "viem": "catalog:",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "catalog:",
     "tsdown": "^0.20.3",
     "typescript": "^5.8.3",
-    "vitest": "^4.0.18"
+    "vitest": "^4.1.11"
   },
   "publishConfig": {
     "access": "public"
